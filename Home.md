@@ -3,6 +3,6 @@
 
 ### Contents:
 
-* [Project structure](ProjectStructure)
-* [Internal Engine Layout](InternalEngineLayout)
-* [Game Objects](GameObjects)
+* [Project structure](Project-Structure)
+* [Internal Engine Layout](Internal-Engine-Layout)
+* [Game Objects](Game-Objects)
