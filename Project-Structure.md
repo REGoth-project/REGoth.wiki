@@ -56,7 +56,7 @@ Build files and tiny Java-Boilerplate-code for building on Android. More documen
 
 ## src/components-folder
 
-Contains most core-object functionality. For information about how the internal component system works, you can read *this* [todo] wiki-page. This is only about the most important files:
+Contains most core-object functionality. For information about how the internal component system works, you can read *this* [Internal-Engine-Layout] wiki-page. This is only about the most important files:
 
 * Entities.h
   * While the name is not really matching, this contains all the different components an entity can have. Other than the definition of the components, there is next to no functionality in here, except some to work with the component mask.
@@ -83,7 +83,7 @@ It contains allocators for content like textures and audio, as well as a list of
 ## src/handle-folder
 
 Definitions of all kinds of handles to things, since bare pointers are only rarely used anywhere inside REGoth. 
-More on handles can be read *here* [todo].
+More on handles can be read *here* [Internal-Engine-Layout#handles].
 
 ## src/logic-folder
 
