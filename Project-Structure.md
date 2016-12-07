@@ -60,7 +60,6 @@ Contains most core-object functionality. For information about how the internal 
 
 * Entities.h
   * While the name is not really matching, this contains all the different components an entity can have. Other than the definition of the components, there is next to no functionality in here, except some to work with the component mask.
-  * One more important thing is the `typedef` of the component-allocator, which generates a wrapper-object, which holds an allocator for each of the components and manages them in parallel.
 
 * Vob.h/cpp
   * To make working with entities as real objects easier, these files provide an access-interface to most used components and the controllers for an entity (or a series of entities) acting as a vob. It also provides basic functionality like creating a vob, setting the transform or changing its visual.
