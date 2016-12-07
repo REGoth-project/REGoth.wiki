@@ -37,6 +37,7 @@
     * Loader is crammed into the `WorldInstance`-class, which can be improved greatly.
     * Preprocessing of the worldmesh and collisionmesh takes ages. Can be cached or speed up.
     * Could be loaded in parallel 
+    * Some kind of progress indicator during loading would be nice
 
 ##### .json (Savegame)
   * Works
@@ -47,6 +48,23 @@
     * Read mobs (Some work is done for that already!)
     * Compress on the fly, maybe do some simple encryption
     * Loader is crammed into `WorldInstance` as well, which can be improved.
+
+### Input
+ * Works
+   * Binding (multiple) keys to actions
+   * Mouse input
+ * TODO
+   * Android-Input is pretty bare
+
+### Video
+ * Works
+   * Drawing of World-Mesh, Static-meshes, Animated models
+   * Fog
+   * Day/Night coloring
+ * TODO
+   * `WorldRender.cpp` doesn't look very good. Rendering-system should be reworked at some point.
+   * Compile the shaders for D3D11/12 on windows
+   * Put shader sources into the repository
 
 ### File formats
 ##### .zen (World)
