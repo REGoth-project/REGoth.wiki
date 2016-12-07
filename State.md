@@ -2,7 +2,6 @@
 
 ## Huge list of everything
 
-* [File formats](#file-formats)
 * [Daedalus-VM (Scripting)](#daedalus-vm-scripting)
 * [World loading](#world-loading)
 * [Input](#input)
@@ -11,9 +10,45 @@
 * [UI](#ui)
 * [Ports](#ports)
 * [Game objects](#game-objects)
+* [File formats](#file-formats)
+
+
+### Daedalus-VM (Scripting)
+##### Code execution
+  * Working
+    * Interpreting all of the daedalus-instructions
+    * Calling functions, stack, etc
+    * Calling externals
+    * Initializing instances
+  * TODO:
+    * Classes are described in `Daedalus::registerGothicEngineClasses`, which can be done automatically. The Daedalus-Symbols of the classes are actually in order, so we can just map everything using that, instead of making use of an evil makro.
+    * Symbols have unused variables and are very heavy, which could be improved
+    * `Externals.cpp` is currently containing **everything** and should be split up.
+    * Creating an NPC is pretty messy, as there are externals defined inside some classes in the `Daedalus`-namespace, triggering callbacks to REGoth-code, pre- and post-versions... That can be improved.
+
+### World loading
+##### .zen
+  * Works
+    * Extracting the world-mesh
+    * Putting vobs
+    * Initializing the world using script-functions (inserting items/npcs)
+  * TODO
+    * Not all vobs implemented (particle-systems, decals)
+    * Loader is crammed into the `WorldInstance`-class, which can be improved greatly.
+    * Preprocessing of the worldmesh and collisionmesh takes ages. Can be cached or speed up.
+    * Could be loaded in parallel 
+
+##### .json (Savegame)
+  * Works
+    * All vob-types supported by the .zen-loader, except mobs!
+    * Inserting NPCs/Items from json-file instead of startup-script
+    * Export/Import of all major controllers
+  * TODO
+    * Read mobs (Some work is done for that already!)
+    * Compress on the fly, maybe do some simple encryption
+    * Loader is crammed into `WorldInstance` as well, whicih can be improved.
 
 ### File formats
-
 ##### .zen (World)
   * Works
     * Opening ASCII- and BinSafe-Files.
@@ -70,18 +105,3 @@
 ##### .DAT (DATFile)
   * TODO
     * Use a union in the opcodes to make them smaller! (PARStackOpCode)
-
-### Daedalus-VM (Scripting)
-
-##### Code execution
-  * Working
-    * Interpreting all of the daedalus-instructions
-    * Calling functions, stack, etc
-    * Calling externals
-    * Initializing instances
-  * TODO:
-    * Classes are described in `Daedalus::registerGothicEngineClasses`, which can be done automatically. The Daedalus-Symbols of the classes are actually in order, so we can just map everything using that, instead of making use of an evil makro.
-    * Symbols have unused variables and are very heavy, which could be improved
-    * `Externals.cpp` is currently containing **everything** and should be split up.
-    * Creating an NPC is pretty messy, as there are externals defined inside some classes in the `Daedalus`-namespace, triggering callbacks to REGoth-code, pre- and post-versions... That can be improved.
-
