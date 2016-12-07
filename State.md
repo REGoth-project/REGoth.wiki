@@ -1,6 +1,4 @@
-# Current Project status
-
-## Huge list of everything
+## Huge list of everything (~~Probably~~ Most likely incomplete)
 
 * [Daedalus-VM (Scripting)](#daedalus-vm-scripting)
 * [World loading](#world-loading)
@@ -127,6 +125,7 @@
    * Swimming 
    * Torches
    * Animation when picking up items
+   * Script-state is not saved/loaded yet
    * ... Probably way more ...
 
 #### MobController
@@ -141,8 +140,21 @@
    * CLosing-animations on chests should be reversed, but the reverse-flag is not yet read from the MDS-file.
 
 ##### ItemController
+  * Done. 
+
+##### VisualController
   * Works
-    * Done. 
+    * Displaying of static and animated meshes
+    * Setting up static collision for triangle-meshes
+  * TODO
+    * Setting up dynamic rigidbody-physics
+    * Particle-Systems
+    * Decals
+    * Removing a collision-mesh from the world
+ 
+##### CameraController
+  * Works
+    * Much stuff, but this thing should be completely rewritten.
 
 
 
