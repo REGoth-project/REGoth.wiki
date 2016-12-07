@@ -96,7 +96,9 @@ That contains:
  * Dialogs
  * Scripting-Engine (Daedalus VM + Script-Externals)
 
-Have a look and poke around the files! Most interfaces should be pretty well documented.
+More information regarding controllers can be found [here](../Game-Objects).
+
+Have a look and poke around the files as well! Most interfaces should be pretty well documented.
 
 ## src/math-folder
 
