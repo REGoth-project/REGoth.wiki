@@ -46,7 +46,7 @@
   * TODO
     * Read mobs (Some work is done for that already!)
     * Compress on the fly, maybe do some simple encryption
-    * Loader is crammed into `WorldInstance` as well, whicih can be improved.
+    * Loader is crammed into `WorldInstance` as well, which can be improved.
 
 ### File formats
 ##### .zen (World)
