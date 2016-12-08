@@ -125,7 +125,6 @@
    * Swimming 
    * Torches
    * Animation when picking up items
-   * Script-state is not saved/loaded yet
    * ... Probably way more ...
 
 #### MobController
