@@ -1,4 +1,4 @@
-# Here is the list of packages required to build the project sorted by distro
+# This is the list of packages required to build the project
 
 ## Fedora
 gcc
