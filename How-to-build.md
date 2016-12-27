@@ -1,6 +1,4 @@
-# How to build the project
-
-## Fedora
+# Fedora
 ### Required packages
 ```gcc  
 gcc-c++  
@@ -32,5 +30,5 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make -j4  
 ```
 
-## Ubuntu
+# Ubuntu
 TODO
