@@ -69,11 +69,12 @@
 
 ### Audio
   * Works
-    * Decoding of Gothics ADPCM compressed .WAV-files
-    * Playback using SFML
+    * Decoding of Gothics ADPCM compressed .WAV-files and PCM .WAV files
+    * Playback of speech in dialogs and some sound effects like level up sound, and log entry added sound
+    * Using OpenAL for 2D sound playback (no spatial sound yet)
   * TODO
-    * SFML is too large. Replace with OpenAL or something similar.
-    * Glitch at the end of decoded ADPCM wavs
+    * sounds triggered by animations
+    * music
 
 ### UI
   * Works
