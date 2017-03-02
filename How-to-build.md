@@ -21,11 +21,45 @@ systemd-devel (provide udev-devel)
 ```
 
 ### Build command
-```sh
+```sh```
 dnf install allThePackageAbove  
 cd path/To/Project  
 mkdir build  
 cd build  
+cmake -DCMAKE_BUILD_TYPE=Release ..  
+make -j4  
+```
+
+# Debian Stretch
+### Required packages
+```gcc  
+gcc-c++
+cmake
+libxinerama-dev
+libvulkan-dev
+libxcursor-dev
+libx11-xcb-dev
+libxcb-image0-dev
+libxcb-randr0-dev
+libudev-dev
+libopenal-dev
+freeglut3-dev
+libjpeg-dev
+libfreetype6-dev
+libxrandr-dev
+libglew-dev
+libsndfile1-dev
+libasound2-dev 
+alsa-utils
+alsa-oss
+```
+
+### Build command
+```sh```
+apt-get install allThePackageAbove  
+cd path/To/Project
+mkdir build
+cd build 
 cmake -DCMAKE_BUILD_TYPE=Release ..  
 make -j4  
 ```
