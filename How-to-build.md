@@ -19,6 +19,7 @@ xcb-util-image-devel
 libXcursor-devel  
 systemd-devel (provide udev-devel)
 vulkan-devel (now that the project use vulkan)  
+alsa-lib-devel (fedora 26 required)
 ```
 
 ### Build command
