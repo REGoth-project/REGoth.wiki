@@ -17,7 +17,8 @@ libxcb-devel
 xcb-util-devel (provide randr extension)  
 xcb-util-image-devel  
 libXcursor-devel  
-systemd-devel (provide udev-devel)  
+systemd-devel (provide udev-devel)
+vulkan-devel (now that the project use vulkan)  
 ```
 
 ### Build command
