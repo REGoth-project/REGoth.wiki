@@ -34,21 +34,21 @@ Planned to hold CMake-Toolchain files for different platforms. Currently only on
 ## src/-folder
 
 Contains the engines 'modules', which can be read more about here:
-* [android] (#srcandroid-folder)
-* [components] (#srccomponents-folder)
-* [content] (#srccontent-folder)
-* [engine] (#srcengine-folder)
-* [handle] (#srchandle-folder)
-* [logic] (#srclogic-folder)
-* [math] (#srcmath-folder)
-* [memory] (#srcmemory-folder)
-* [physics] (#srcphysics-folder)
-* [render] (#srcrender-folder)
-* [scripts] (#srcscripts-folder)
-* [shaders] (#srcshaders-folder)
-* [target] (#srctarget-folder)
-* [ui] (#srcui-folder)
-* [utils] (#srcutils-folder)
+* [android](#srcandroid-folder)
+* [components](#srccomponents-folder)
+* [content](#srccontent-folder)
+* [engine](#srcengine-folder)
+* [handle](#srchandle-folder)
+* [logic](#srclogic-folder)
+* [math](#srcmath-folder)
+* [memory](#srcmemory-folder)
+* [physics](#srcphysics-folder)
+* [render](#srcrender-folder)
+* [scripts](#srcscripts-folder)
+* [shaders](#srcshaders-folder)
+* [target](#srctarget-folder)
+* [ui](#srcui-folder)
+* [utils](#srcutils-folder)
 
 ## src/android-folder
 
