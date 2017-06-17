@@ -7,7 +7,7 @@ Probably more
 ### Building
 Go to the `REGoth-Android`-Subfolder, run the following command to build the APK and install it on the connected device:
 ```sh
-ANDROID_NDK_HOME=paht/to/android-ndk ./gradlew installArmDebug
+ANDROID_NDK_HOME=path/to/android-ndk ./gradlew installArmDebug
 ```
 
 # Fedora
