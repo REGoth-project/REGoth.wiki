@@ -5,6 +5,8 @@
 * Probably more
 
 ### Building
+> At the moment of writing, you will need to `git checkout android-fixes-2` before building
+
 Go to the `REGoth-Android`-Subfolder, run the following command to build the APK and install it on the connected device:
 ```sh
 ANDROID_NDK_HOME=path/to/android-ndk ./gradlew installArmDebug
