@@ -1,8 +1,8 @@
 # Android
 ### Required Software
-Android-NDK (r14 or newer): `https://developer.android.com/ndk/downloads/index.html`
-Java
-Probably more
+*Android-NDK (r14 or newer): `https://developer.android.com/ndk/downloads/index.html`
+*Java
+*Probably more
 
 ### Building
 Go to the `REGoth-Android`-Subfolder, run the following command to build the APK and install it on the connected device:
