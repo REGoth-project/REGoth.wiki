@@ -1,6 +1,5 @@
 # Windows
 ## Visual Studio 2017
-### Building
 1.) Open up the cloned REGoth folder in Visual Studio 2017, which will then load and cache its cmake configuration. The output log should notify you of any errors or missing dependencies during the cmake process.
 
 2.) To allow for proper launching and debugging of the REGoth.exe process, choose the `CMake -> Debug And Launch Settings -> src\target\REGoth.exe` menu item. This will open up a `launch.vs.json` file for you to configure your Gothic path and command line arguments in.
