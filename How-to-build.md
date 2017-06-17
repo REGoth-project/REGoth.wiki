@@ -15,7 +15,7 @@
       "project": "CMakeLists.txt",
       "projectTarget": "src\\target\\REGoth.exe",
       "name": "Gothic",
-      "currentDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Gothic\\system",
+      "currentDir": "C:\\Steam\\steamapps\\common\\Gothic\\system",
       "args": [
         "-g ..",
         "-w world.zen"
@@ -26,7 +26,7 @@
       "project": "CMakeLists.txt",
       "projectTarget": "src\\target\\REGoth.exe",
       "name": "Gothic II",
-      "currentDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Gothic II\\system",
+      "currentDir": "C:\\Steam\\steamapps\\common\\Gothic II\\system",
       "args": [
         "-g ..",
         "-w newworld.zen"
