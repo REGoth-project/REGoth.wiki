@@ -1,3 +1,44 @@
+# Windows
+## Visual Studio 2017
+### Building
+1.) Open up the cloned REGoth folder in Visual Studio 2017, which will then load and cache its cmake configuration. The output log should notify you of any errors or missing dependencies during the cmake process.
+
+2.) To allow for proper launching and debugging of the REGoth.exe process, choose the `CMake -> Debug And Launch Settings -> src\target\REGoth.exe` menu item. This will open up a `launch.vs.json` file for you to configure your Gothic path and command line arguments in.
+
+**Example for Gothic and Gothic II start elements:**
+```json
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "src\\target\\REGoth.exe",
+      "name": "Gothic",
+      "currentDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Gothic\\system",
+      "args": [
+        "-g ..",
+        "-w world.zen"
+      ]
+    },
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "src\\target\\REGoth.exe",
+      "name": "Gothic II",
+      "currentDir": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Gothic II\\system",
+      "args": [
+        "-g ..",
+        "-w newworld.zen"
+      ]
+    }
+  ]
+}
+```
+
+3.) Choose your build configuration (i.e. `x64-Debug`) and the start element `Gothic` or `Gothic II` at the top.
+
 # Android
 ### Required Software
 * Android-NDK (r14 or newer): `https://developer.android.com/ndk/downloads/index.html`
@@ -37,7 +78,7 @@ alsa-lib-devel (fedora 26 required)
 ```
 
 ### Build command
-```sh```
+```sh
 dnf install allThePackageAbove  
 cd path/To/Project  
 mkdir build  
@@ -71,7 +112,7 @@ alsa-oss
 ```
 
 ### Build command
-```sh```
+```sh
 apt-get install allThePackageAbove  
 cd path/To/Project
 mkdir build
