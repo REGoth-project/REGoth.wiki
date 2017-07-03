@@ -86,7 +86,7 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 make -j4  
 ```
 
-# Debian Stretch
+# Debian Stretch / Ubuntu 16.04
 ### Required packages
 ```gcc  
 gcc-c++
@@ -119,6 +119,3 @@ cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..  
 make -j4  
 ```
-
-# Ubuntu
-TODO
