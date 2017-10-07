@@ -44,7 +44,6 @@ Contains the engines 'modules', which can be read more about here:
 * [memory](#srcmemory-folder)
 * [physics](#srcphysics-folder)
 * [render](#srcrender-folder)
-* [scripts](#srcscripts-folder)
 * [shaders](#srcshaders-folder)
 * [target](#srctarget-folder)
 * [ui](#srcui-folder)
@@ -117,11 +116,8 @@ So called "RenderSystems" are stored here, which, for example, can draw the main
 These need be be called from somewhere inside the WorldInstance manuall at the moment, and the API is far from done.
 Currently everything is crammed into "WorldRender" so we at least get to see something on screen.
 
-## src/scripts-folder
-Will contain (working) build-scripts for the shaders. No purpose at the moment.
-
 ## src/shaders-folder
-Shader-sources, not very up-to date right now.
+Source files for vertex, fragment and other shaders. Compiled shaders are located in `content/shaders` and are tracked in repository as well, for simplicity. You can recompile shaders with `make -f src/shaders/makefile rebuild-all` command.
 
 ## src/target-folder
 "main"-function, so to say, of REGoth resides here. This initializes the engine, loads the start-world and reacts to input. Mostly debug-code and a little bit of "startup and run the engine".
