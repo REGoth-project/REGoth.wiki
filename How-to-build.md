@@ -119,3 +119,21 @@ cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..  
 make -j4  
 ```
+
+# MacOS
+
+### Required packages
+
+You need to have _Command Line Tools_ installed. To do that, run `xcode-select --install` in your terminal.
+
+### Build command
+
+Building is the same as in Linux, with no extra steps:
+
+```sh
+cd path/To/Project
+mkdir build
+cd build 
+cmake -DCMAKE_BUILD_TYPE=Release ..  
+make -j4  
+```
