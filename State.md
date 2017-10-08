@@ -35,10 +35,6 @@
     * Not all vobs implemented (particle-systems, decals)
     * Loader is crammed into the `WorldInstance`-class, which can be improved greatly.
     * Preprocessing of the worldmesh and collisionmesh takes ages. Can be cached or speed up.
-    * Could be loaded in parallel 
-    * Some kind of progress indicator during loading would be nice
-    * Loading and managing of Freepoints
-    * Extracting the BSP-Tree and using it for culling and sections (NPC-houses)
 
 ##### .json (Savegame)
   * Works
@@ -65,29 +61,28 @@
  * TODO
    * `WorldRender.cpp` doesn't look very good. Rendering-system should be reworked at some point.
    * Compile the shaders for D3D11/12 on windows
-   * Put shader sources into the repository
 
 ### Audio
   * Works
     * Decoding of Gothics ADPCM compressed .WAV-files and PCM .WAV files
     * Playback of speech in dialogs and some sound effects like level up sound, and log entry added sound
-    * Using OpenAL for 2D sound playback (no spatial sound yet)
+    * Ambient sounds
+    * Animation-triggered sounds
+    * Using OpenAL for 2D and 3D sound playback
   * TODO
-    * sounds triggered by animations
     * music
 
 ### UI
   * Works
-    * Basic tree-structure for UI
-    * Debug-drawing of dialogs using Imgui
-    * Displaying dialog-options using Imgui
-    * Displaying dialog-lines using Imgui
-  * TODO
-    * Basically everything
+    * Main menu (mostly)
+    * Log-screen
+    * Status-screen (basic only)
     * Usage of Gothics original font files (zCFont from ZenLib) + drawing them
-    * Console
-    * Dialogs are still pretty rough. No animations, dialog-selection pops up between sentences.
-    * Inventory, menus, ...
+    * Advanced Console
+    * Dialogue animations
+  * TODO
+    * Inventory
+    * Settings-screen
 
 ### Ports
   * Works
@@ -97,7 +92,6 @@
     * Android
   * TODO
     * bgfx-cmake fails to compile on BSD (clang)
-    * Audio not implemented on android
     * N64-port
  
 ### Game Objects
@@ -109,23 +103,17 @@
    * Equipping all kinds of items
    * Using Mobs (still early version)
    * [More, but I'm tired right now] 
+   * Moving to arbitrary positions
  * Todo
    * Rename to CharacterController
-   * Remove old routine system
    * Implement proper physics
-   * Implement proper pathfinding (Currently only following the waynet)
    * NPCs take other paths than in the original (Baal Parvez runs through the forest from the old camp (I think!))
    * Many Event-Messages are not implemented yet
-   * Player movement should be done using messages as well
-   * Some monsters not playing idle-animation
    * Fighting system
    * States like death, unconsciousness, burning, etc
-   * Proper inventory (UI)
    * NPCs not reacting to the player going into their houses
-   * Proper animation-library (For all kinds of weapons, etc)
    * Swimming 
    * Torches
-   * Animation when picking up items
    * ... Probably way more ...
 
 #### MobController
@@ -137,7 +125,6 @@
  * TODO
    * Find out what the max-state is and block it there
    * Complicated mobs like alchemy-tables, beds, doors are not implemented yet
-   * CLosing-animations on chests should be reversed, but the reverse-flag is not yet read from the MDS-file.
 
 ##### ItemController
   * Done. 
@@ -146,9 +133,9 @@
   * Works
     * Displaying of static and animated meshes
     * Setting up static collision for triangle-meshes
+    * Particle-Systems
   * TODO
     * Setting up dynamic rigidbody-physics
-    * Particle-Systems
     * Decals
     * Removing a collision-mesh from the world
  
@@ -168,14 +155,14 @@
       * oCMOB
       * oCMobInter
       * oCMobContainer
+      * Particle-Effects
+      * Ambient-Sounds
     * Reading Waynet
   * TODO:
     * Vobs
-      * Particle-Effects
       * Other types of Mobs
       * Decals
       * Triggers
-      * Ambient-Sounds
       * Movers
       * more?
 
@@ -192,11 +179,10 @@
 
 ##### .MDS (zCModelPrototype)
   * Works
-    * Reading some of the contents of the text-version in Gothic 1
+    * Reading text version of G1
+    * Reading binary version of G2
+    * Reading animation events
   * TODO
-    * Most features. Parser is pretty bare as well.
-    * Binary files used by G2 (G1 uses text) not supported at all
-    * Reading of animation-events
 
 ##### .MAN (zCModelAni)
   * TODO
