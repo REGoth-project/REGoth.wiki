@@ -117,7 +117,7 @@ These need be be called from somewhere inside the WorldInstance manuall at the m
 Currently everything is crammed into "WorldRender" so we at least get to see something on screen.
 
 ## src/shaders-folder
-Source files for vertex, fragment and other shaders. Compiled shaders are located in `content/shaders` and are tracked in repository as well, for simplicity. You can recompile shaders with `make -f src/shaders/makefile rebuild-all` command.
+Source files for vertex, fragment and other shaders. Compiled shaders are located in `content/shaders` and are tracked in repository as well, for simplicity. You can recompile shaders with `make -f src/shaders/makefile rebuild-all` command. It requires `shaderc` tools from `bgfx`, you can build it once with `cd lib/bgfx-cmake/bgfx/ && make tools` command.
 
 ## src/target-folder
 "main"-function, so to say, of REGoth resides here. This initializes the engine, loads the start-world and reacts to input. Mostly debug-code and a little bit of "startup and run the engine".
