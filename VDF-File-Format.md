@@ -43,7 +43,7 @@ It's always `0x00000050`
 
 ### Jump address
 
-If the entry is a directory, it stores the number of sub-entries inside of it, otherwise it stores the offset at which the first byte of the file is found
+If the entry is a directory, it stores an index of the first entry inside it, otherwise it stores the offset at which the first byte of the file is found
 
 ### Entry size
 
